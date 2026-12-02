@@ -112,7 +112,7 @@ window.I18N = {
     'beyond.5': 'Viajero',
     'beyond.6': 'Skills, más allá del código',
     'beyond.7': 'Guitarra, batería, bajo, teclados. Compongo música original en Logic Pro y produzco mis propias canciones como <strong>Bedoy Project</strong>.',
-    'beyond.8': 'Mi banda actual. Si Bedoy Project soy yo solo en Logic Pro, <strong>Morfema</strong> es música hecha en conjunto con otras personas.',
+    'beyond.8': 'Mi banda actual. Si Bedoy Project soy yo solo en Logic Pro, <strong>Morfema</strong> es música hecha en conjunto con Néstor Guerrero (<strong>mejor amigo</strong>).',
     'beyond.9': 'Capturando el mundo desde arriba, un vuelo a la vez — y luego editando las tomas hasta convertirlas en algo que valga la pena compartir. Ciudades, atardeceres y paisajes de Aguascalientes y más allá.',
     'beyond.10': 'Explorando nuevos lugares y culturas, desde rincones escondidos de México hasta el otro lado del mundo — casi siempre con un drone en la mochila.',
     'beyond.11': 'Estoy construyendo <strong>my-skills</strong>, un catálogo personal de skills enfocado en la música y la producción más que en el código.',
@@ -122,6 +122,7 @@ window.I18N = {
     'beyond.15': 'Morfema en Spotify ↗',
     'beyond.17': 'Todos los links ↗',
     'beyond.18': 'Sigue a @bedoydotfly ↗',
+    'beyond.19': '@blacknred123 ↗',
 
     'nav.7': 'Galería',
     'gallery.title': 'Desde el cielo',
@@ -275,7 +276,7 @@ window.I18N = {
     'beyond.5': 'Viaggiatore',
     'beyond.6': 'Skill, oltre il codice',
     'beyond.7': 'Chitarra, batteria, basso, tastiere. Compongo musica originale in Logic Pro e produco i miei brani come <strong>Bedoy Project</strong>.',
-    'beyond.8': 'La mia band di oggi. Se Bedoy Project sono io da solo in Logic Pro, <strong>Morfema</strong> è musica fatta insieme ad altre persone.',
+    'beyond.8': 'La mia band di oggi. Se Bedoy Project sono io da solo in Logic Pro, <strong>Morfema</strong> è musica fatta insieme a Néstor Guerrero (<strong>migliore amico</strong>).',
     'beyond.9': 'Catturo il mondo dall’alto, un volo alla volta — e poi monto le riprese finché non diventano qualcosa da condividere. Città, tramonti e paesaggi di Aguascalientes e non solo.',
     'beyond.10': 'Esploro nuovi luoghi e culture, dagli angoli nascosti del Messico all’altra parte del mondo — di solito con un drone nello zaino.',
     'beyond.11': 'Sto costruendo <strong>my-skills</strong>, un catalogo personale di skill dedicato alla musica e alla produzione più che al codice.',
@@ -285,6 +286,7 @@ window.I18N = {
     'beyond.15': 'Morfema su Spotify ↗',
     'beyond.17': 'Tutti i link ↗',
     'beyond.18': 'Segui @bedoydotfly ↗',
+    'beyond.19': '@blacknred123 ↗',
 
     'nav.7': 'Galleria',
     'gallery.title': 'Dall’alto',
